@@ -1,0 +1,32 @@
+# Build outputs
+build/
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+
+# IDEs
+.vscode/
+.idea/
+*.cbp
+*.layout
+*.depend
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile.bak
+
+# Distribution
+dist/
+*.zip
